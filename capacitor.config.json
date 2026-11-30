@@ -1,0 +1,11 @@
+{
+  "appId": "com.moneymo.finance",
+  "appName": "MONEYMO",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#090814"
+  }
+}
